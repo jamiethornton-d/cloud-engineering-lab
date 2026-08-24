@@ -15,3 +15,11 @@ I am a cloud engineering student of the AWS track.
 
 ## Projects
 Projects coming soon!
+
+## 2026 learning Goals
+-Build my first AWS project
+-Practice Linux
+-Learn basic bash
+-Learn Terraform
+-Explore CI/CD 
+-Learn cloud monitoring
